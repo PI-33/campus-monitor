@@ -1,0 +1,32 @@
+{
+  "portal": {
+    "url": "https://webvpn.bupt.edu.cn/http/77726476706e69737468656265737421fdee0f9e32207c1e7b0c9ce29b5b/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1154",
+    "loginUrl": "https://webvpn.bupt.edu.cn/login",
+    "homeUrl": "https://webvpn.bupt.edu.cn/",
+    "listSelector": "ul.newslist.list-unstyled > li",
+    "titleSelector": "a",
+    "titleAttr": "title",
+    "urlSelector": "a",
+    "urlAttr": "href",
+    "urlPrefix": "https://webvpn.bupt.edu.cn/http/77726476706e69737468656265737421fdee0f9e32207c1e7b0c9ce29b5b/",
+    "dateSelector": "span.time",
+    "authorSelector": "span.author",
+    "waitMs": 2000,
+    "loginIndicator": "/login"
+  },
+  "check": {
+    "intervalSeconds": 60,
+    "maxItems": 20,
+    "consecutiveFailAlert": 5
+  },
+  "notify": {
+    "feishuChatId": "oc_你的群聊ID",
+    "larkCliBin": "/Users/pi/.nvm/versions/node/v24.13.1/bin/lark-cli",
+    "sendQrcodeOnExpire": true
+  },
+  "cdpProxy": {
+    "baseUrl": "http://localhost:3457",
+    "webAccessCheckDeps": "/Users/pi/1-Projects/GitHub_Proj/web-access/scripts/check-deps.mjs",
+    "proxyPort": 3457
+  }
+}
